@@ -10,4 +10,8 @@ if [[ -f "$USER_ENV" ]]; then
   set +a
 fi
 cd "$APP_ROOT"
-exec python3 -m umaru_buddy "$@"
+PYTHON="$APP_ROOT/.venv/bin/python"
+if [[ ! -x "$PYTHON" ]]; then
+  PYTHON="$(command -v python3)"
+fi
+exec "$PYTHON" -m umaru_buddy "$@"
