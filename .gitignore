@@ -1,5 +1,6 @@
-__pycache__/
-*.py[cod]
-.env
-*.log
-.DS_Store
+secrets.json
+config.json
+daily_cache.json
+pycache/
+*.pyc
+.umaru.lock
