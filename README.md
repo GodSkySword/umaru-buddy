@@ -21,7 +21,6 @@ A lightweight, zero-dependency Umaru Doma (*Himouto! Umaru-chan*) desktop compan
 2. Add your free API keys:
    ```bash
    cp secrets.example.json secrets.json
-   # Paste your Gemini AI Studio and/or Groq API keys inside secrets.json
    ```
 3. Run the companion:
    ```bash
